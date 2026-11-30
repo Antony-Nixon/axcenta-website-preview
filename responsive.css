@@ -1,4 +1,5 @@
 /* Responsive integrity layer: prevents narrow dashboard tiles and hero collisions. */
+@media (min-width:801px){.container{width:min(1680px,calc(100% - 64px));}}
 .visual .cards{min-width:0;grid-template-columns:repeat(3,minmax(0,1fr));}
 .visual .cards article,.visual .cards article>*{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal;}
 .visual .cards article b{line-height:1.25;}
